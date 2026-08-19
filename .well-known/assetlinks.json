@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dantescaccianoce_dotcom.twa",
+        "sha256_cert_fingerprints": ["F3:48:29:B8:2A:70:FA:88:9D:06:54:F5:06:18:00:9F:5F:48:0C:49:3D:93:2F:05:22:A2:17:EF:CC:51:37:A4"]
+      }
+    }]
